@@ -2,7 +2,7 @@
 
 Cloud Solutions Architect with 20+ years in IT, from hands-on infrastructure to multi-cloud architecture and security governance in a global organization. This repository brings together a personal reference project on Google Cloud, my articles on cloud architecture, resilience, and governance, and the way I approach architecture.
 
-- **Platforms:** Azure and Google Cloud (primary) · AWS (architecture and Terraform)
+- **Platforms:** Azure and Google Cloud
 - **Focus:** migration and modernization · hybrid connectivity · identity-aware access · cloud security and guardrails · resilience
 - **Automation:** Terraform · GitHub Actions · keyless CI/CD (federated credentials)
 - **Certifications:** Google Professional Cloud Architect · Azure Solutions Architect Expert (AZ-305) · Azure Administrator Associate (AZ-104) · Azure Security Engineer (AZ-500) · Terraform Associate
